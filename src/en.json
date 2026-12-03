@@ -1,6 +1,6 @@
 {
   "meta": {
-    "title": "Mohamed Walaa Zain — Backend & Web Developer",
+    "title": "Mohamed Walaa Zain — Software Engineer",
     "description": "PHP, Laravel, SQL and JavaScript projects by Mohamed Walaa Zain. Explore a bilingual storefront, simulated banking and a food-ordering API."
   },
   "skip": "Skip to content",
@@ -21,7 +21,7 @@
     "Contact"
   ],
   "hero": {
-    "eyebrow": "MOHAMED WALAA ZAIN / BACKEND & WEB DEVELOPER",
+    "eyebrow": "MOHAMED WALAA ZAIN / SOFTWARE ENGINEER",
     "title": "I build web apps that handle money and orders without surprises.",
     "stack": "PHP · Laravel · SQL · JavaScript",
     "projects": "See my projects",
@@ -45,7 +45,7 @@
         "note": "MASR, 4 Oct 2026"
       }
     ],
-    "photoCaption": "MOHAMED WALAA ZAIN / BACKEND & WEB DEVELOPER",
+    "photoCaption": "MOHAMED WALAA ZAIN / SOFTWARE ENGINEER",
     "nameLines": [
       "Mohamed",
       "Walaa Zain"
@@ -527,35 +527,35 @@
     "title": "How I build and learn.",
     "groups": [
       {
-        "title": "Build",
+        "title": "Programming and frameworks",
         "items": [
-          "PHP / Laravel",
-          "SQL / Vanilla JavaScript",
-          "HTML & CSS / Blade"
+          "PHP / Python / JavaScript / TypeScript",
+          "SQL / HTML & CSS",
+          "Laravel / Node.js / Express.js / Prisma"
         ]
       },
       {
-        "title": "Connect services",
+        "title": "APIs and web",
         "items": [
-          "REST APIs / Laravel Sanctum",
-          "API Resources / OpenAPI",
-          "Paymob sandbox / Signed webhooks"
+          "REST APIs / Laravel Sanctum / API Resources",
+          "OpenAPI / Message queues / Paymob",
+          "WordPress / Shopify / SEO"
         ]
       },
       {
-        "title": "Keep data safe",
+        "title": "Data and cloud",
         "items": [
-          "MySQL / PostgreSQL / Eloquent",
-          "Transactions / Row locking",
-          "Authorization policies / Validation"
+          "MySQL / PostgreSQL / SQLite / AWS RDS",
+          "Eloquent / Transactions / Row locking",
+          "AWS: S3 / Lambda / Firehose / RDS"
         ]
       },
       {
-        "title": "Check my work",
+        "title": "Delivery and quality",
         "items": [
-          "PHPUnit / Pest / Frontend logic tests",
-          "Postman / Git & GitHub",
-          "Performance measurement / OOP & SOLID"
+          "PHPUnit / Pest / Postman / Git & GitHub",
+          "Docker / Nginx / CI/CD / LocalStack",
+          "Authorization policies / Validation / OOP & SOLID"
         ]
       }
     ],
@@ -563,7 +563,7 @@
     "degree": "B.Sc. in Artificial Intelligence",
     "university": "Kafrelsheikh University · 2023",
     "study": "Self-directed courses",
-    "bio": "I build web applications with PHP, Laravel, SQL, and JavaScript. I turn requirements into clear screens and careful data rules. I worked independently on MASR Security, following requirements from its manager. My own projects help me test harder problems.",
+    "bio": "Software engineer with 3+ years of hands-on web development. Since June 2026, I’ve worked as a paid, part-time freelance Laravel developer for MASR Security. Earlier freelance work included websites for an accessories company and Al Rakb Travel. My 2023 graduation project was a Python robot arm using computer vision.",
     "opportunities": "Jobs and freelance work are welcome. Remote, hybrid, and on-site work are open for discussion.",
     "aboutAlt": "Mohamed Walaa Zain standing by the waterfront at night.",
     "capabilities": "Tools and practices",
@@ -587,7 +587,8 @@
       }
     ],
     "location": "6th of October, Giza, Egypt",
-    "learningSource": "Laracasts.com"
+    "learningSource": "Laracasts.com",
+    "coursework": "Coursework: Machine Learning, Deep Learning, Computer Vision, Data Structures & Algorithms, Databases"
   },
   "faq": {
     "eyebrow": "04 / A FEW ANSWERS",
@@ -625,7 +626,7 @@
     "text": "Jobs and freelance work are welcome. Remote, hybrid, and on-site work are open for discussion.",
     "name": "Mohamed Walaa Zain"
   },
-  "footer": "Backend & Web Developer",
+  "footer": "Software Engineer",
   "back": "Back to top",
   "portfolio": "Download portfolio PDF",
   "legacy": "Previous portfolio",

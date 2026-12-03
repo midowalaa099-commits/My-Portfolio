@@ -1,6 +1,6 @@
 {
   "meta": {
-    "title": "محمد ولاء زين — مطور باك إند وويب",
+    "title": "محمد ولاء زين — مهندس برمجيات",
     "description": "مشاريع محمد ولاء زين باستخدام PHP وLaravel وSQL وJavaScript. متجر عربي وإنجليزي، وبنك تجريبي، وAPI لطلبات الأكل."
   },
   "skip": "روح للمحتوى",
@@ -21,7 +21,7 @@
     "التواصل"
   ],
   "hero": {
-    "eyebrow": "محمد ولاء زين / مطور باك إند وويب",
+    "eyebrow": "محمد ولاء زين / مهندس برمجيات",
     "title": "ببني تطبيقات ويب تتعامل مع الفلوس والطلبات من غير مفاجآت.",
     "stack": "PHP · Laravel · SQL · JavaScript",
     "projects": "شوف مشاريعي",
@@ -45,7 +45,7 @@
         "note": "MASR، 4 أكتوبر 2026"
       }
     ],
-    "photoCaption": "محمد ولاء زين / مطور باك إند وويب",
+    "photoCaption": "محمد ولاء زين / مهندس برمجيات",
     "nameLines": [
       "محمد",
       "ولاء زين"
@@ -173,35 +173,35 @@
     "title": "إزاي ببني وبتعلّم.",
     "groups": [
       {
-        "title": "أبني",
+        "title": "البرمجة والأطر",
         "items": [
-          "PHP / Laravel",
-          "SQL / Vanilla JavaScript",
-          "HTML & CSS / Blade"
+          "PHP / Python / JavaScript / TypeScript",
+          "SQL / HTML & CSS",
+          "Laravel / Node.js / Express.js / Prisma"
         ]
       },
       {
-        "title": "أربط الخدمات",
+        "title": "واجهات وخدمات الويب",
         "items": [
-          "REST APIs / Laravel Sanctum",
-          "API Resources / OpenAPI",
-          "Paymob في الاختبار / Signed webhooks"
+          "REST APIs / Laravel Sanctum / API Resources",
+          "OpenAPI / Message queues / Paymob",
+          "WordPress / Shopify / SEO"
         ]
       },
       {
-        "title": "أحافظ على البيانات",
+        "title": "البيانات والسحابة",
         "items": [
-          "MySQL / PostgreSQL / Eloquent",
-          "معاملات قاعدة البيانات / قفل الصفوف",
-          "سياسات الصلاحيات / التحقق من البيانات"
+          "MySQL / PostgreSQL / SQLite / AWS RDS",
+          "Eloquent / معاملات قاعدة البيانات / قفل الصفوف",
+          "AWS: S3 / Lambda / Firehose / RDS"
         ]
       },
       {
-        "title": "أراجع شغلي",
+        "title": "التسليم والجودة",
         "items": [
-          "PHPUnit / Pest / اختبارات منطق الواجهة",
-          "Postman / Git & GitHub",
-          "قياس الأداء / أساسيات OOP وSOLID"
+          "PHPUnit / Pest / Postman / Git & GitHub",
+          "Docker / Nginx / CI/CD / LocalStack",
+          "الصلاحيات / التحقق من البيانات / OOP وSOLID"
         ]
       }
     ],
@@ -209,7 +209,7 @@
     "degree": "بكالوريوس الذكاء الاصطناعي",
     "university": "جامعة كفر الشيخ · 2023",
     "study": "كورسات بتعلّم ذاتي",
-    "bio": "ببني تطبيقات ويب بـ PHP وLaravel وSQL وJavaScript. بحوّل المتطلبات لشاشات واضحة وقواعد تحافظ على البيانات. اشتغلت على MASR Security بنفسي بناءً على متطلبات مديره. ومشاريعي الشخصية بتساعدني أجرّب وأختبر مشاكل أصعب.",
+    "bio": "مهندس برمجيات بخبرة عملية أكتر من 3 سنين في تطوير الويب. من يونيو 2026 بشتغل فريلانسر Laravel بشكل مدفوع وجزئي مع MASR Security. قبل كده عملت مواقع لشركة إكسسوارات وشركة الركب للنقل الطلابي. ومشروع تخرجي سنة 2023 كان ذراع روبوت ببايثون ورؤية حاسوبية.",
     "opportunities": "متاح لفرص التوظيف والشغل الحر. الشغل عن بُعد أو الهجين أو من المكتب، كله قابل للنقاش.",
     "aboutAlt": "محمد ولاء زين واقف جنب الميّه بالليل.",
     "capabilities": "الأدوات وطريقة الشغل",
@@ -233,7 +233,8 @@
       }
     ],
     "location": "6 أكتوبر، الجيزة، مصر",
-    "learningSource": "Laracasts.com"
+    "learningSource": "Laracasts.com",
+    "coursework": "مواد دراسية: تعلم الآلة والتعلم العميق والرؤية الحاسوبية وهياكل البيانات والخوارزميات وقواعد البيانات"
   },
   "faq": {
     "eyebrow": "04 / إجابات سريعة",
@@ -271,7 +272,7 @@
     "text": "متاح لفرص التوظيف والشغل الحر. الشغل عن بُعد أو الهجين أو من المكتب، كله قابل للنقاش.",
     "name": "محمد ولاء زين"
   },
-  "footer": "مطور باك إند وويب",
+  "footer": "مهندس برمجيات",
   "back": "ارجع لفوق",
   "portfolio": "حمّل ملف البورتفوليو PDF",
   "legacy": "البورتفوليو السابق",

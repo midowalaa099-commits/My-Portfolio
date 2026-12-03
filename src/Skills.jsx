@@ -11,6 +11,6 @@ export default function Skills({ t }) {
     <div className="working-method"><h3>{skills.howTitle}</h3><div>{skills.how.map((step, index) => <article key={step.title}><span aria-hidden="true">0{index + 1}</span><h4>{step.title}</h4><p>{step.text}</p></article>)}</div></div>
     <h3 className="capabilities-title">{skills.capabilities}</h3>
     <div className="skill-grid">{skills.groups.map((group, index) => <div className="skill" key={group.title}><span aria-hidden="true">0{index + 1}</span><h4>{group.title}</h4><ul>{group.items.map(item => <li key={item}>{item}</li>)}</ul></div>)}</div>
-    <div className="education"><div><h3>{skills.education}</h3><p>{skills.degree}<br />{skills.university}</p></div><div><h3>{skills.study}</h3>{config.learningSource && <p className="courses"><a href={config.learningSource} target="_blank" rel="noreferrer"><bdi>{skills.learningSource}</bdi></a></p>}</div></div>
+    <div className="education"><div><h3>{skills.education}</h3><p>{skills.degree}<br />{skills.university}</p>{skills.coursework && <p>{skills.coursework}</p>}</div><div><h3>{skills.study}</h3>{config.learningSource && <p className="courses"><a href={config.learningSource} target="_blank" rel="noreferrer"><bdi>{skills.learningSource}</bdi></a></p>}</div></div>
   </section>;
 }
