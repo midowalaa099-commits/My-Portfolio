@@ -54,7 +54,7 @@ export default function App({ initialLang = 'en', page = 'home' }) {
             <a className="button" href="#projects">{t.hero.projects}</a>
             {config.cvFile && <a className="button secondary" href={config.cvFile} download>{t.cv}</a>}
           </div>
-          <p className="identity-stack"><bdi>{t.hero.stack}</bdi></p>
+          {t.hero.stack && <p className="identity-stack"><bdi>{t.hero.stack}</bdi></p>}
           <p className="availability"><span aria-hidden="true" />{t.hero.availability}</p>
         </div>
         {config.portrait && <figure className="portrait identity-portrait">
